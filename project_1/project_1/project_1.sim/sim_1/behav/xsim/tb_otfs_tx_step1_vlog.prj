@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../../../../rtl/dd_grid_mapper.v" \
+"../../../../../../rtl/otfs_tx_step1.v" \
+"../../../../../../rtl/prbs_gen.v" \
+"../../../../../../rtl/qpsk_mapper.v" \
+"../../../../../../tb/tb_otfs_tx_step1.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
