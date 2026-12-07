@@ -1,7 +1,0 @@
-Time resolution is 1 ps
-Grid full after 1025 clock cycles (1024 symbols)
-PASS: all 1024 grid entries match the Python model
-$finish called at time : 25060971 ps : File "D:/University/fyp2/fpga_otfs/tb/tb_otfs_tx_step1.v" Line 58
-Grid full after 1025 clock cycles (1024 symbols)
-PASS: all 1024 grid entries match the Python model
-$finish called at time : 25060971 ps : File "D:/University/fyp2/fpga_otfs/tb/tb_otfs_tx_step1.v" Line 58

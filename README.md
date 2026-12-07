@@ -1,55 +1,43 @@
-# OTFS transmitter on FPGA, step 1: PRBS → QPSK → delay-Doppler grid
+# OTFS sensing: ISAC simulation and FPGA baseband
 
-```
-prbs_gen ──2 bits──► qpsk_mapper ──I,Q──► dd_grid_mapper ──► block RAM (address = k*M + l)
-(PRBS-15)            (3GPP 38.211)        (l = i mod M, k = i div M)
-```
+Group 20 final-year project, University of Moratuwa.
+An integrated sensing and communication (ISAC) head at 5.85 GHz that uses an OTFS
+waveform to detect a UAV and extract its rotor micro-Doppler.
 
-| Folder | What is in it |
+| Folder | What it is |
 |---|---|
-| `python/golden_model.py` | Reference model of all three blocks. Writes `sim/expected_grid.hex` |
-| `rtl/prbs_gen.v` | PRBS-15 (x^15 + x^14 + 1), 2 bits per clock |
-| `rtl/qpsk_mapper.v` | QPSK, Q1.15 output (±23170 = ±0.7071) |
-| `rtl/dd_grid_mapper.v` | Writes symbols onto the M × N grid in block RAM; stops after one frame |
-| `rtl/otfs_tx_step1.v` | Top level connecting the three |
-| `tb/tb_otfs_tx_step1.v` | Reads the whole grid back and compares it with the Python file. Prints PASS or FAIL |
+| [`isac_sim/`](isac_sim) | Python package: OFDM/OTFS ISAC simulation of drone rotor micro-Doppler (scenario presets, channel, radar processing, NSP/SET time-frequency analysis, feature extraction). Reproduces and extends Wei et al., 2024. |
+| [`fpga_otfs/`](fpga_otfs) | OTFS **transmitter** on FPGA, step 1: PRBS → QPSK → delay-Doppler grid, with a Python golden model and a self-checking testbench. |
+| [`fpga_rx/`](fpga_rx) | Sensing **receiver** chain on FPGA (Zybo prototype): front end → OFDM FFT → CSI estimation with static-channel cancellation → range IFFT → MTI, with a bit-accurate Python model, block testbenches and Vivado Tcl scripts. |
 
-Grid for now: **M = 64 delay bins × N = 16 Doppler bins** (small, so simulation is fast).
-Change `M`, `N`, `ORDER` and `SEED` in **both** `golden_model.py` and the testbench.
+Each FPGA folder has its own README with run instructions.
 
-## Run it
+## Layout
 
-1. **Golden vectors**
-   ```
-   cd python
-   python golden_model.py
-   ```
-   Prints the first symbols (bits → symbol → (l, k)) and writes `sim/expected_grid.hex`.
+The repository root matches the local `fyp2/` working folder, so relative paths keep working.
+For example, `fpga_rx/python/gen_vectors.py` and `analyze.py` import `isac_sim` from the repository root.
 
-2. **Simulate in Vivado**
-   - New RTL project, part `xcvu9p-flga2104-2L-e` (or pick the VCU118 board).
-   - *Add Sources*: everything in `rtl/`. *Add Simulation Sources*: `tb/tb_otfs_tx_step1.v`.
-   - Add `sim/expected_grid.hex` as a simulation source too, so Vivado copies it next to the simulator.
-   - Set `tb_otfs_tx_step1` as top, then *Run Behavioral Simulation* → *Run All*.
-   - The Tcl console should show `PASS: all 1024 grid entries match the Python model`.
-   - In the waveform window, look at `u_prbs/m_bits`, `u_qpsk/m_i`, `u_qpsk/m_q`, `u_grid/l`, `u_grid/k`.
+```
+otfs-sensing/
+├── isac_sim/          Python ISAC simulation package
+├── fpga_otfs/         OTFS TX: rtl/ tb/ python/ sim/ project_1/ (Vivado project file + IP .xci)
+├── fpga_rx/           Sensing RX: rtl/ tb/ python/ scripts/ sim/ data/ docs/
+└── requirements.txt   numpy, matplotlib
+```
 
-   **Or with Icarus Verilog** (quick, free):
-   ```
-   cd sim
-   iverilog -g2012 -o tb.vvp ../tb/tb_otfs_tx_step1.v ../rtl/*.v
-   vvp tb.vvp
-   gtkwave tb_otfs_tx_step1.vcd      # optional: view the waveforms
-   ```
+## Setup
 
-## How the blocks talk: valid / ready
-Every link uses the AXI-Stream style handshake: data moves only on a clock edge where
-`valid` **and** `ready` are both 1. The PRBS only advances when the QPSK mapper takes its
-bits, and the grid mapper drops `ready` when the frame is full, so the whole chain pauses.
-The Xilinx FFT IP used in the next steps has the same interface.
+```bash
+pip install -r requirements.txt
+python -c "import isac_sim; print(isac_sim.project_5p85())"
+```
 
-## Next steps
-1. Read the grid out in both orders, row by row and column by column. That is the corner turn needed for the ISFFT.
-2. ISFFT = DFT along delay for each Doppler row, then IDFT along Doppler for each delay column, using the Xilinx FFT IP. Add the same step to `golden_model.py` with numpy first.
-3. Heisenberg transform = IFFT per OFDM symbol + cyclic prefix (the normal OFDM modulator).
-4. Scale up M and N towards the real grid.
+## What is not in git
+
+These are generated, so `.gitignore` leaves them out:
+
+- **`fpga_rx/data/*.bin`** (`rx_in.bin`, `ref_in.bin`, `tx_frame_sc16.bin`, `model_out.bin`): run
+  `python fpga_rx/python/gen_vectors.py --symbols 2048`.
+- **`fpga_rx/vivado/`**: run `source fpga_rx/scripts/create_project.tcl` in Vivado.
+- **Vivado build output** (`*.cache`, `*.gen`, `*.runs`, `*.sim`, `*.ip_user_files`, logs, bitstreams):
+  Vivado recreates these from the `.xpr` and the `.xci` files.

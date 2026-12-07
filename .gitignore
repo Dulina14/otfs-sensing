@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Generated data (rebuild with fpga_rx/python/gen_vectors.py) ----
+# The binary vectors are 35-64 MB each, too big to keep in git.
+fpga_rx/data/*.bin
+
+# ---- Vivado: generated project folders ----
+# fpga_rx/vivado/ is rebuilt by fpga_rx/scripts/create_project.tcl
+fpga_rx/vivado/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.vvp
+*.pb
+*.dcp
+*.bit
+*.xsa
+webtalk*
+usage_statistics_webtalk.*
+vivado_pid*.zip
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
