@@ -1,0 +1,38 @@
+Time resolution is 1 ps
+tb_chain_bd: 6 symbols, 26304 ADC samples, r_keep 256
+Note:   - SCALING_SCH: in_ptr = 1, out_ptr = 1
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - C_CHANNELS  = 1
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - field_width = 12
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - Copying SCALE_SCH from 12 downto 1 to 12 downto 1
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - SCALING_SCH: in_ptr = 1, out_ptr = 1
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - C_CHANNELS  = 1
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - field_width = 12
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - Copying SCALE_SCH from 12 downto 1 to 12 downto 1
+Time: 0 ps  Iteration: 0  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - SCALING_SCH: in_ptr = 1, out_ptr = 1
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - C_CHANNELS  = 1
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - field_width = 12
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - Copying SCALE_SCH from 12 downto 1 to 12 downto 1
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_ofdm/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - SCALING_SCH: in_ptr = 1, out_ptr = 1
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - C_CHANNELS  = 1
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - field_width = 12
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - Copying SCALE_SCH from 12 downto 1 to 12 downto 1
+Time: 0 ps  Iteration: 1  Process: /tb_chain_bd/dut/chain_bd_i/fft_range/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94237  File: D:/AMDDesignTools/2026.1/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+tb_chain_bd: 1536/1536 outputs, SNR vs model 49.6 dB, max |error| 9.2 LSB, TLAST errors 0
+tb_chain_bd: PASS
+$finish called at time : 442215 ns : File "D:/University/fyp2/fpga_rx/tb/tb_chain_bd.v" Line 94
+INFO: xsimkernel Simulation Memory Usage: 96084 KB (Peak: 96084 KB), Simulation CPU Usage: 356546 ms

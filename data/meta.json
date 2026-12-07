@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "dc_bypass": 0,
+    "dc_shift": 14,
+    "start_skip": 0,
+    "cp_len": 288,
+    "leak_en": 1,
+    "leak_shift": 6,
+    "csi_shift": 5,
+    "r_keep": 256,
+    "mti_bypass": 0,
+    "mti_shift": 7,
+    "pkt_syms": 2048,
+    "fft1_shift": 10,
+    "fft2_shift": 12
+  },
+  "n_sym": 2048,
+  "seed": 1,
+  "lam": 1.0,
+  "window": "hann",
+  "adc_dbfs": -18.0,
+  "t_sym": 3.5677083333333334e-05,
+  "fc": 5850000000.0,
+  "range_bin_m": 1.2198586344401041,
+  "target_range_m": 30.0,
+  "flags": {
+    "fe_sat": false,
+    "fft1_sat": false,
+    "csi_sat": false,
+    "fft2_sat": false,
+    "mti_sat": false
+  }
+}

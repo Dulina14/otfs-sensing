@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../../../rtl/rx_frontend.v" \
+"../../../../../rtl/csi_est.v" \
+"../../../../../rtl/range_mti.v" \
+"../../../../fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fe_0/sim/chain_bd_fe_0.v" \
+"../../../../fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_csi_0/sim/chain_bd_csi_0.v" \
+"../../../../fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_mti_0/sim/chain_bd_mti_0.v" \
+"../../../../fyp_rx.ip_user_files/bd/chain_bd/sim/chain_bd.v" \
+"../../../../fyp_rx.gen/sources_1/bd/chain_bd/hdl/chain_bd_wrapper.v" \
+"../../../../../tb/tb_chain_bd.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

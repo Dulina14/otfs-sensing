@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fft_ofdm_0/sim/chain_bd_fft_ofdm_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'chain_bd_fft_ofdm_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fft_range_0/sim/chain_bd_fft_range_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'chain_bd_fft_range_0'

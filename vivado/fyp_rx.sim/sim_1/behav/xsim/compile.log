@@ -1,0 +1,24 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/rtl/rx_frontend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rx_frontend
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/rtl/csi_est.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module csi_est
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/rtl/range_mti.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module range_mti
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fe_0/sim/chain_bd_fe_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module chain_bd_fe_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_csi_0/sim/chain_bd_csi_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module chain_bd_csi_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_mti_0/sim/chain_bd_mti_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module chain_bd_mti_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/sim/chain_bd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module chain_bd
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/chain_bd/hdl/chain_bd_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module chain_bd_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/tb/tb_chain_bd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_chain_bd
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fft_ofdm_0/sim/chain_bd_fft_ofdm_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'chain_bd_fft_ofdm_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/University/fyp2/fpga_rx/vivado/fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fft_range_0/sim/chain_bd_fft_range_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'chain_bd_fft_range_0'

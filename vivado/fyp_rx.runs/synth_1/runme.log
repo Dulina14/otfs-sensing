@@ -1,0 +1,350 @@
+
+*** Running vivado
+    with args -log rx_bd_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source rx_bd_wrapper.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 22-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Dec  5 16:00:46 2026
+# Process ID         : 41904
+# Current directory  : D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1
+# Command line       : vivado.exe -log rx_bd_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source rx_bd_wrapper.tcl
+# Log file           : D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/rx_bd_wrapper.vds
+# Journal file       : D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1\vivado.jou
+# Running On         : Manjula
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 1690 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16893 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28167 MB
+# Available Virtual  : 7178 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Sat Dec  5 16:00:46 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source rx_bd_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:24 ; elapsed = 00:00:15 . Memory (MB): peak = 592.332 ; gain = 267.426
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/AMDDesignTools/2026.1/Vivado/data/ip'.
+add_files: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 656.750 ; gain = 54.496
+Command: synth_design -top rx_bd_wrapper -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25168
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1458.488 ; gain = 577.320
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_wrapper' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/hdl/rx_bd_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:13]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_csi_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_csi_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_csi_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_csi_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_dma_ref_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_dma_ref_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_dma_ref_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_dma_ref_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'rx_bd_dma_ref_0' is unconnected for instance 'dma_ref' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:323]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tkeep' of module 'rx_bd_dma_ref_0' is unconnected for instance 'dma_ref' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:323]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'rx_bd_dma_ref_0' is unconnected for instance 'dma_ref' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:323]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'rx_bd_dma_ref_0' is unconnected for instance 'dma_ref' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:323]
+WARNING: [Synth 8-7023] instance 'dma_ref' of module 'rx_bd_dma_ref_0' has 40 connections declared, but only 36 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:323]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_dma_rx_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_dma_rx_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_dma_rx_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_dma_rx_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'rx_bd_dma_rx_0' is unconnected for instance 'dma_rx' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tkeep' of module 'rx_bd_dma_rx_0' is unconnected for instance 'dma_rx' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'rx_bd_dma_rx_0' is unconnected for instance 'dma_rx' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'rx_bd_dma_rx_0' is unconnected for instance 'dma_rx' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'rx_bd_dma_rx_0' is unconnected for instance 'dma_rx' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'rx_bd_dma_rx_0' is unconnected for instance 'dma_rx' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+WARNING: [Synth 8-7023] instance 'dma_rx' of module 'rx_bd_dma_rx_0' has 64 connections declared, but only 58 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:360]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_fe_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_fe_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_fe_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_fe_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_fft_ofdm_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_fft_ofdm_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_fft_ofdm_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_fft_ofdm_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'event_frame_started' of module 'rx_bd_fft_ofdm_0' is unconnected for instance 'fft_ofdm' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:436]
+WARNING: [Synth 8-7071] port 'event_status_channel_halt' of module 'rx_bd_fft_ofdm_0' is unconnected for instance 'fft_ofdm' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:436]
+WARNING: [Synth 8-7071] port 'event_data_in_channel_halt' of module 'rx_bd_fft_ofdm_0' is unconnected for instance 'fft_ofdm' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:436]
+WARNING: [Synth 8-7071] port 'event_data_out_channel_halt' of module 'rx_bd_fft_ofdm_0' is unconnected for instance 'fft_ofdm' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:436]
+WARNING: [Synth 8-7023] instance 'fft_ofdm' of module 'rx_bd_fft_ofdm_0' has 19 connections declared, but only 15 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:436]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_fft_range_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_fft_range_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_fft_range_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_fft_range_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'event_frame_started' of module 'rx_bd_fft_range_0' is unconnected for instance 'fft_range' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:452]
+WARNING: [Synth 8-7071] port 'event_status_channel_halt' of module 'rx_bd_fft_range_0' is unconnected for instance 'fft_range' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:452]
+WARNING: [Synth 8-7071] port 'event_data_in_channel_halt' of module 'rx_bd_fft_range_0' is unconnected for instance 'fft_range' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:452]
+WARNING: [Synth 8-7071] port 'event_data_out_channel_halt' of module 'rx_bd_fft_range_0' is unconnected for instance 'fft_range' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:452]
+WARNING: [Synth 8-7023] instance 'fft_range' of module 'rx_bd_fft_range_0' has 19 connections declared, but only 15 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:452]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_ic_gp_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_ic_gp_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_ic_gp_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_ic_gp_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'rx_bd_ic_gp_0' is unconnected for instance 'ic_gp' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+WARNING: [Synth 8-7071] port 'M00_AXI_wstrb' of module 'rx_bd_ic_gp_0' is unconnected for instance 'ic_gp' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'rx_bd_ic_gp_0' is unconnected for instance 'ic_gp' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'rx_bd_ic_gp_0' is unconnected for instance 'ic_gp' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+WARNING: [Synth 8-7071] port 'M01_AXI_wstrb' of module 'rx_bd_ic_gp_0' is unconnected for instance 'ic_gp' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'rx_bd_ic_gp_0' is unconnected for instance 'ic_gp' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+WARNING: [Synth 8-7023] instance 'ic_gp' of module 'rx_bd_ic_gp_0' has 97 connections declared, but only 91 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:468]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_ic_hp_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_ic_hp_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_ic_hp_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_ic_hp_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_mti_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_mti_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_mti_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_mti_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_ps7_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_ps7_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_ps7_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_ps7_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ENET0_MDIO_MDC' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'ENET0_MDIO_O' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'ENET0_MDIO_T' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE0_OUT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE1_OUT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE2_OUT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'rx_bd_ps7_0' is unconnected for instance 'ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+WARNING: [Synth 8-7023] instance 'ps7' of module 'rx_bd_ps7_0' has 118 connections declared, but only 104 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:662]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_regs_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_regs_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_regs_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_regs_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_rst_ps7_0' [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_rst_ps7_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_rst_ps7_0' (0#1) [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/.Xil/Vivado-41904-Manjula/realtime/rx_bd_rst_ps7_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'rx_bd_rst_ps7_0' is unconnected for instance 'rst_ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:816]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'rx_bd_rst_ps7_0' is unconnected for instance 'rst_ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:816]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'rx_bd_rst_ps7_0' is unconnected for instance 'rst_ps7' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:816]
+WARNING: [Synth 8-7023] instance 'rst_ps7' of module 'rx_bd_rst_ps7_0' has 10 connections declared, but only 7 given [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:816]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd' (0#1) [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/synth/rx_bd.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_wrapper' (0#1) [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/hdl/rx_bd_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1589.055 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_ps7_0/rx_bd_ps7_0/rx_bd_ps7_0_in_context.xdc] for cell 'rx_bd_i/ps7'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_ps7_0/rx_bd_ps7_0/rx_bd_ps7_0_in_context.xdc] for cell 'rx_bd_i/ps7'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_rst_ps7_0/rx_bd_rst_ps7_0/rx_bd_rst_ps7_0_in_context.xdc] for cell 'rx_bd_i/rst_ps7'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_rst_ps7_0/rx_bd_rst_ps7_0/rx_bd_rst_ps7_0_in_context.xdc] for cell 'rx_bd_i/rst_ps7'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_dma_rx_0/rx_bd_dma_rx_0/rx_bd_dma_rx_0_in_context.xdc] for cell 'rx_bd_i/dma_rx'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_dma_rx_0/rx_bd_dma_rx_0/rx_bd_dma_rx_0_in_context.xdc] for cell 'rx_bd_i/dma_rx'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_dma_ref_0/rx_bd_dma_ref_0/rx_bd_dma_ref_0_in_context.xdc] for cell 'rx_bd_i/dma_ref'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_dma_ref_0/rx_bd_dma_ref_0/rx_bd_dma_ref_0_in_context.xdc] for cell 'rx_bd_i/dma_ref'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_regs_0/rx_bd_regs_0/rx_bd_regs_0_in_context.xdc] for cell 'rx_bd_i/regs'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_regs_0/rx_bd_regs_0/rx_bd_regs_0_in_context.xdc] for cell 'rx_bd_i/regs'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_fe_0/rx_bd_fe_0/rx_bd_fe_0_in_context.xdc] for cell 'rx_bd_i/fe'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_fe_0/rx_bd_fe_0/rx_bd_fe_0_in_context.xdc] for cell 'rx_bd_i/fe'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_csi_0/rx_bd_csi_0/rx_bd_csi_0_in_context.xdc] for cell 'rx_bd_i/csi'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_csi_0/rx_bd_csi_0/rx_bd_csi_0_in_context.xdc] for cell 'rx_bd_i/csi'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_mti_0/rx_bd_mti_0/rx_bd_mti_0_in_context.xdc] for cell 'rx_bd_i/mti'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_mti_0/rx_bd_mti_0/rx_bd_mti_0_in_context.xdc] for cell 'rx_bd_i/mti'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_fft_ofdm_0/rx_bd_fft_ofdm_0/rx_bd_fft_ofdm_0_in_context.xdc] for cell 'rx_bd_i/fft_ofdm'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_fft_ofdm_0/rx_bd_fft_ofdm_0/rx_bd_fft_ofdm_0_in_context.xdc] for cell 'rx_bd_i/fft_ofdm'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_fft_range_0/rx_bd_fft_range_0/rx_bd_fft_ofdm_0_in_context.xdc] for cell 'rx_bd_i/fft_range'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_fft_range_0/rx_bd_fft_range_0/rx_bd_fft_ofdm_0_in_context.xdc] for cell 'rx_bd_i/fft_range'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_ic_gp_0/rx_bd_ic_gp_0/rx_bd_ic_gp_0_in_context.xdc] for cell 'rx_bd_i/ic_gp'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_ic_gp_0/rx_bd_ic_gp_0/rx_bd_ic_gp_0_in_context.xdc] for cell 'rx_bd_i/ic_gp'
+Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_ic_hp_0/rx_bd_ic_hp_0/rx_bd_ic_hp_0_in_context.xdc] for cell 'rx_bd_i/ic_hp'
+Finished Parsing XDC File [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_ic_hp_0/rx_bd_ic_hp_0/rx_bd_ic_hp_0_in_context.xdc] for cell 'rx_bd_i/ic_hp'
+Parsing XDC File [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1589.055 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 1589.055 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 1589.055 ; gain = 707.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:38 ; elapsed = 00:00:40 . Memory (MB): peak = 1620.441 ; gain = 739.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1793.914 ; gain = 912.746
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1794.691 ; gain = 913.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1805.449 ; gain = 924.281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------+----------+
+|      |BlackBox name     |Instances |
++------+------------------+----------+
+|1     |rx_bd_csi_0       |         1|
+|2     |rx_bd_dma_ref_0   |         1|
+|3     |rx_bd_dma_rx_0    |         1|
+|4     |rx_bd_fe_0        |         1|
+|5     |rx_bd_fft_ofdm_0  |         1|
+|6     |rx_bd_fft_range_0 |         1|
+|7     |rx_bd_ic_gp_0     |         1|
+|8     |rx_bd_ic_hp_0     |         1|
+|9     |rx_bd_mti_0       |         1|
+|10    |rx_bd_ps7_0       |         1|
+|11    |rx_bd_regs_0      |         1|
+|12    |rx_bd_rst_ps7_0   |         1|
++------+------------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |rx_bd_csi       |     1|
+|2     |rx_bd_dma_ref   |     1|
+|3     |rx_bd_dma_rx    |     1|
+|4     |rx_bd_fe        |     1|
+|5     |rx_bd_fft_ofdm  |     1|
+|6     |rx_bd_fft_range |     1|
+|7     |rx_bd_ic_gp     |     1|
+|8     |rx_bd_ic_hp     |     1|
+|9     |rx_bd_mti       |     1|
+|10    |rx_bd_ps7       |     1|
+|11    |rx_bd_regs      |     1|
+|12    |rx_bd_rst_ps7   |     1|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:35 ; elapsed = 00:00:54 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+Synthesis Optimization Complete : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 2080.125 ; gain = 1198.957
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2080.125 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2092.891 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 37904565
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+44 Infos, 48 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:05 ; elapsed = 00:01:11 . Memory (MB): peak = 2096.879 ; gain = 1440.129
+INFO: [Common 17-1381] The checkpoint 'D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1/rx_bd_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file rx_bd_wrapper_utilization_synth.rpt -pb rx_bd_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 16:02:34 2026...

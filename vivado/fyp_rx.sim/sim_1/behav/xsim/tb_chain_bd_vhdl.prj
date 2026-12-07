@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fft_ofdm_0/sim/chain_bd_fft_ofdm_0.vhd" \
+"../../../../fyp_rx.ip_user_files/bd/chain_bd/ip/chain_bd_fft_range_0/sim/chain_bd_fft_range_0.vhd" \
+
+# Do not sort compile order
+nosort

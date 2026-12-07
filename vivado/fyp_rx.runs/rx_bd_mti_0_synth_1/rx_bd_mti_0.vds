@@ -1,0 +1,295 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 22-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Dec  5 15:41:58 2026
+# Process ID         : 24668
+# Current directory  : D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_mti_0_synth_1
+# Command line       : vivado.exe -log rx_bd_mti_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source rx_bd_mti_0.tcl
+# Log file           : D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_mti_0_synth_1/rx_bd_mti_0.vds
+# Journal file       : D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_mti_0_synth_1\vivado.jou
+# Running On         : Manjula
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 1690 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16893 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28167 MB
+# Available Virtual  : 4978 MB
+#-----------------------------------------------------------
+ERROR: [Common 17-354] Could not open 'C' for writing.
+source rx_bd_mti_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:57 ; elapsed = 00:00:46 . Memory (MB): peak = 591.238 ; gain = 267.645
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/AMDDesignTools/2026.1/Vivado/data/ip'.
+Command: synth_design -top rx_bd_mti_0 -part xc7z010clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 34596
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 1411.785 ; gain = 577.336
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'rx_bd_mti_0' [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_mti_0/synth/rx_bd_mti_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'range_mti' [D:/University/fyp2/fpga_rx/rtl/range_mti.v:18]
+	Parameter NFFT bound to: 4096 - type: integer 
+	Parameter LB bound to: 12 - type: integer 
+	Parameter RMAX bound to: 1024 - type: integer 
+	Parameter RB bound to: 10 - type: integer 
+	Parameter MF bound to: 8 - type: integer 
+	Parameter CW bound to: 26 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'range_mti' (0#1) [D:/University/fyp2/fpga_rx/rtl/range_mti.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'rx_bd_mti_0' (0#1) [d:/University/fyp2/fpga_rx/vivado/fyp_rx.gen/sources_1/bd/rx_bd/ip/rx_bd_mti_0/synth/rx_bd_mti_0.v:53]
+INFO: [Synth 8-7129] Port s_axis_tlast in module range_mti is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:42 ; elapsed = 00:00:53 . Memory (MB): peak = 1538.684 ; gain = 704.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:42 ; elapsed = 00:00:54 . Memory (MB): peak = 1538.684 ; gain = 704.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:42 ; elapsed = 00:00:54 . Memory (MB): peak = 1538.684 ; gain = 704.234
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1538.684 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1570.848 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.314 . Memory (MB): peak = 1571.012 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:20 ; elapsed = 00:01:36 . Memory (MB): peak = 1571.012 ; gain = 736.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:20 ; elapsed = 00:01:36 . Memory (MB): peak = 1571.012 ; gain = 736.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:20 ; elapsed = 00:01:36 . Memory (MB): peak = 1571.012 ; gain = 736.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:21 ; elapsed = 00:01:37 . Memory (MB): peak = 1571.012 ; gain = 736.562
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
+	   3 Input   32 Bit       Adders := 2     
+	   3 Input   28 Bit       Adders := 2     
+	   2 Input   26 Bit       Adders := 2     
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 1     
++---Registers : 
+	               52 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 3     
+	                1 Bit    Registers := 6     
++---RAMs : 
+	              52K Bit	(1024 X 52 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   52 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	   2 Input   16 Bit        Muxes := 4     
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3917] design rx_bd_mti_0 has port m_axis_tkeep[3] driven by constant 1
+INFO: [Synth 8-3917] design rx_bd_mti_0 has port m_axis_tkeep[2] driven by constant 1
+INFO: [Synth 8-3917] design rx_bd_mti_0 has port m_axis_tkeep[1] driven by constant 1
+INFO: [Synth 8-3917] design rx_bd_mti_0 has port m_axis_tkeep[0] driven by constant 1
+INFO: [Synth 8-7129] Port s_axis_tlast in module rx_bd_mti_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:40 ; elapsed = 00:01:58 . Memory (MB): peak = 1643.652 ; gain = 809.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+---------------+-----------+----------------------+---------------+
+|Module Name | RTL Object    | Inference | Size (Depth x Width) | Primitives    | 
++------------+---------------+-----------+----------------------+---------------+
+|rx_bd_mti_0 | inst/cmem_reg | Implied   | 1 K x 52             | RAM64M x 576  | 
++------------+---------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:41 ; elapsed = 00:01:59 . Memory (MB): peak = 1643.652 ; gain = 809.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+---------------+-----------+----------------------+---------------+
+|Module Name | RTL Object    | Inference | Size (Depth x Width) | Primitives    | 
++------------+---------------+-----------+----------------------+---------------+
+|rx_bd_mti_0 | inst/cmem_reg | Implied   | 1 K x 52             | RAM64M x 576  | 
++------------+---------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:43 ; elapsed = 00:02:01 . Memory (MB): peak = 1649.531 ; gain = 815.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    92|
+|2     |LUT1     |    51|
+|3     |LUT2     |    82|
+|4     |LUT3     |   102|
+|5     |LUT4     |    68|
+|6     |LUT5     |    66|
+|7     |LUT6     |   623|
+|8     |MUXF7    |   208|
+|9     |MUXF8    |    52|
+|10    |RAM64M   |   544|
+|11    |RAM64X1D |    32|
+|12    |FDRE     |   309|
+|13    |FDSE     |     1|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1883.984 ; gain = 1049.535
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:17 ; elapsed = 00:02:17 . Memory (MB): peak = 1883.984 ; gain = 1017.207
+Synthesis Optimization Complete : Time (s): cpu = 00:02:09 ; elapsed = 00:02:30 . Memory (MB): peak = 1884.984 ; gain = 1049.535
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.159 . Memory (MB): peak = 1897.039 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 928 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'rx_bd_mti_0' is not ideal for floorplanning, since the cellview 'range_mti' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1999.891 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 576 instances were transformed.
+  RAM64M => RAM64M (RAMD64E(x4)): 544 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 32 instances
+
+Synth Design complete | Checksum: d924b827
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+29 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:33 ; elapsed = 00:03:03 . Memory (MB): peak = 2000.875 ; gain = 1362.172
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.069 . Memory (MB): peak = 2000.875 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_mti_0_synth_1/rx_bd_mti_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file rx_bd_mti_0_utilization_synth.rpt -pb rx_bd_mti_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 15:46:18 2026...

@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="rx_bd_fft_ofdm_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_fft_ofdm_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_mti_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_mti_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_csi_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_csi_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_fft_range_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_fft_range_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="rx_bd_fft_ofdm_0_synth_1"/>
+	</Run>
+	<Run Id="rx_bd_ic_gp_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_ic_gp_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_ic_hp_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_ic_hp_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_rst_ps7_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_rst_ps7_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_ps7_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_ps7_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_dma_rx_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_dma_rx_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_regs_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_regs_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_dma_ref_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_dma_ref_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="rx_bd_fe_0_synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/rx_bd_fe_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="D:/University/fyp2/fpga_rx/vivado/fyp_rx.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="rx_bd_fft_ofdm_0_synth_1"/>
+		<Parent Id="rx_bd_mti_0_synth_1"/>
+		<Parent Id="rx_bd_csi_0_synth_1"/>
+		<Parent Id="rx_bd_fft_range_0_synth_1"/>
+		<Parent Id="rx_bd_ic_gp_0_synth_1"/>
+		<Parent Id="rx_bd_ic_hp_0_synth_1"/>
+		<Parent Id="rx_bd_rst_ps7_0_synth_1"/>
+		<Parent Id="rx_bd_ps7_0_synth_1"/>
+		<Parent Id="rx_bd_dma_rx_0_synth_1"/>
+		<Parent Id="rx_bd_regs_0_synth_1"/>
+		<Parent Id="rx_bd_dma_ref_0_synth_1"/>
+		<Parent Id="rx_bd_fe_0_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+		<Parameter Name="general.usePosixSpawnForFork" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

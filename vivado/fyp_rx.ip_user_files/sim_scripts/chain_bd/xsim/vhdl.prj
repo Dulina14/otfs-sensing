@@ -1,0 +1,6 @@
+vhdl xil_defaultlib  \
+"../../../bd/chain_bd/ip/chain_bd_fft_ofdm_0/sim/chain_bd_fft_ofdm_0.vhd" \
+"../../../bd/chain_bd/ip/chain_bd_fft_range_0/sim/chain_bd_fft_range_0.vhd" \
+
+# Do not sort compile order
+nosort

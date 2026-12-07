@@ -1,0 +1,7 @@
+chain_bd_fe_0.v,verilog,xil_defaultlib,../../../bd/chain_bd/ip/chain_bd_fe_0/sim/chain_bd_fe_0.v,incdir="../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+chain_bd_csi_0.v,verilog,xil_defaultlib,../../../bd/chain_bd/ip/chain_bd_csi_0/sim/chain_bd_csi_0.v,incdir="../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+chain_bd_mti_0.v,verilog,xil_defaultlib,../../../bd/chain_bd/ip/chain_bd_mti_0/sim/chain_bd_mti_0.v,incdir="../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+chain_bd_fft_ofdm_0.vhd,vhdl,xil_defaultlib,../../../bd/chain_bd/ip/chain_bd_fft_ofdm_0/sim/chain_bd_fft_ofdm_0.vhd,incdir="../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+chain_bd_fft_range_0.vhd,vhdl,xil_defaultlib,../../../bd/chain_bd/ip/chain_bd_fft_range_0/sim/chain_bd_fft_range_0.vhd,incdir="../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+chain_bd.v,verilog,xil_defaultlib,../../../bd/chain_bd/sim/chain_bd.v,incdir="../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v
