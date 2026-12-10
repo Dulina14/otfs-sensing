@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+sim/xelab.log sim/xelab.pb sim/xelab_csi_est.log sim/xelab_range_mti.log sim/xelab_rx_frontend.log sim/xelab_rx_regs.log
+sim/xsim.dir sim/xsim.jou sim/xsim.log sim/xsim_20952.backup.jou sim/xsim_20952.backup.log sim/xsim_2800.backup.jou sim/xsim_2800.backup.log sim/xsim_7828.backup.jou sim/xsim_7828.backup.log
+*.jou
+*.log
+vivado/ vivado_vcu118/
+data/rb_ref.bin data/rb_rx.bin
+fix/

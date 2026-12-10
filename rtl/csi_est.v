@@ -128,8 +128,16 @@ module csi_est #(
     wire q_ovf = (q3r != qar) | (q3i != qai);
     wire signed [AW+1:0] dr  = {{2{qar[QW-1]}}, qar, {LF{1'b0}}} - {{2{a3r[AW-1]}}, a3r};
     wire signed [AW+1:0] di  = {{2{qai[QW-1]}}, qai, {LF{1'b0}}} - {{2{a3i[AW-1]}}, a3i};
-    wire signed [AW+1:0] anr = {{2{a3r[AW-1]}}, a3r} + (dr >>> g_eff);
-    wire signed [AW+1:0] ani = {{2{a3i[AW-1]}}, a3i} + (di >>> g_eff);
+    // NOTE: a concatenation {..} is UNSIGNED in Verilog, and one unsigned operand makes
+    // the whole expression unsigned, which turns ">>>" into a LOGICAL shift. Keep the
+    // sign-extended A and the shifted step in their own signed wires so the shift is
+    // arithmetic. (The old one-line form was wrong for gear >= 3, i.e. from symbol 8.)
+    wire signed [AW+1:0] a3r_x = {{2{a3r[AW-1]}}, a3r};
+    wire signed [AW+1:0] a3i_x = {{2{a3i[AW-1]}}, a3i};
+    wire signed [AW+1:0] drs   = dr >>> g_eff;
+    wire signed [AW+1:0] dis   = di >>> g_eff;
+    wire signed [AW+1:0] anr   = a3r_x + drs;
+    wire signed [AW+1:0] ani   = a3i_x + dis;
     reg               s3;
 
     // ---- stage-4 combinational: cancellation + output saturation ----

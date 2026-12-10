@@ -133,7 +133,34 @@ DMAs: `dma_rx` at 0x4040_0000 (MM2S = ADC samples, S2MM = output) and
   If a property name or pin name is refused, the script prints a WARNING or stops with the name.
   Send the message and it can be fixed quickly.
 
-## Moving to the VCU118
+## VCU118 version (Vivado 2018.2)
+
+The VCU118 has no ARM processor, so `create_project_vcu118.tcl` builds a different
+"system" around the same chain:
+
+- **DDR4 C1** (board preset; 2 GB mapped at 0x8000_0000) holds the test data.
+- **A halted MicroBlaze**, used only as XSDB's way into the AXI bus. It runs no program.
+- **One SmartConnect** links the MicroBlaze and both DMAs to DDR4 and the registers.
+- **The chain clock is 122.88 MHz** (from the DDR4 UI clock through a clk_wiz), the real ADC rate.
+
+```bat
+cd D:\University\fyp2\fpga_rx\python
+python gen_vectors.py --symbols 1024          :: smaller first test (JTAG loading is slow)
+```
+```tcl
+# Vivado 2018.2 Tcl console
+cd D:/University/fyp2/fpga_rx/scripts
+source create_project_vcu118.tcl              ;# writes vivado_vcu118/addr_map.tcl
+source build_vcu118.tcl                       ;# bitstream + utilization/timing reports
+```
+```bat
+cd D:\University\fyp2\fpga_rx\scripts
+C:\Xilinx\Vivado\2018.2\bin\xsdb.bat run_on_board_vcu118.tcl
+cd ..\python
+python analyze.py --board ..\data\out.bin
+```
+
+## Moving to the VCU118 (live ADC, later)
 
 - Change `PART` and the board in `create_project.tcl`.
 - Replace the PS7 + `dma_rx` MM2S source with the AD9648 LVDS capture
